@@ -1,0 +1,48 @@
+{
+  "readers": [
+    {
+      "readerId": "KX-001",
+      "telegramId": 1608568210,
+      "username": "Sherali_Omonov",
+      "firstName": "Sherali",
+      "lastName": "Omonov",
+      "phone": "+998336362000",
+      "status": "approved",
+      "depositedCount": 0,
+      "takenCount": 0,
+      "points": 0,
+      "joinedDate": "07.04.2026"
+    },
+    {
+      "readerId": "KX-002",
+      "telegramId": 1719065276,
+      "username": "Yangiboy_01",
+      "firstName": "Yangiboy",
+      "lastName": "Abdigapporov",
+      "phone": "+998997750105",
+      "status": "approved",
+      "depositedCount": 0,
+      "takenCount": 0,
+      "points": 0,
+      "joinedDate": "07.04.2026"
+    }
+  ],
+  "books": [
+    {
+      "id": "1775562006811990",
+      "title": "Oltin Zanglamas",
+      "author": "Shuhrat",
+      "condition": "Yaxshi",
+      "status": "available",
+      "ownerTelegramId": null,
+      "addedDate": "07.04.2026",
+      "takenByTelegramId": null,
+      "takenDate": null,
+      "overdueNotified": false
+    }
+  ],
+  "admins": [],
+  "meta": {
+    "lastReaderNumber": 2
+  }
+}
